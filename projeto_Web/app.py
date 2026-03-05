@@ -55,6 +55,9 @@ def pagina_inicial():
     # O ** "desempacota" o dicionário: é equivalente a escrever
     # render_template('index.html', titulo=dados['titulo'], subtitulo=dados['subtitulo'], ...)
 
+    @app.route('/Codigos')
+    def exibe_codigos();
+        return render_template('codigos.html')
 
 if __name__ == '__main__':
     app.run(debug=True)
